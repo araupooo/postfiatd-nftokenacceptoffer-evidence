@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type29_delegatable_optional_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_nft_v1_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_neither_offer_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_broker_fee_direct_mode_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_broker_fee_zero_or_negative_brokered_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_broker_fee_positive_brokered_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_direct_buy_or_sell_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "lt_nftoken_offer_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_buy_offer_zero_id_not_found",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_sell_offer_missing_not_found",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_expired_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_negative_amount_fix_on_bad_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_negative_amount_fix_off_passes_check_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_token_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_asset_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_loop_same_owner_v12_cant_accept_own",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_loop_same_owner_pre_v12_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_sell_gt_buy_insufficient_payment",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_sell_eq_buy_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_buy_destination_v12_not_submitter_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_destination_pre_v12_counterparty_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_sell_destination_pre_v12_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_broker_fee_issue_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_broker_fee_ge_buy_insufficient_payment",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_broker_fee_leaves_seller_short",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_broker_fee_exact_spread_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_broker_fee_trustline_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_buy_offer_is_sell_type_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_sell_offer_not_sell_type_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_own_offer_cant_accept",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_buy_acceptor_not_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_sell_seller_not_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_destination_mismatch_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_buy_buyer_insufficient_funds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "direct_sell_acceptor_insufficient_funds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "brokered_submitter_funds_not_checked_v12",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_authorized_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "deep_frozen_seller_passthrough_ungated",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "transfer_fee_no_issuer_line_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "transfer_fee_native_amount_skips_line_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_direct_sell_royalty_split",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_direct_issuer_is_party_no_cut",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_brokered_broker_then_royalty_on_remainder",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_brokered_no_fee_seller_gets_remainder",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "pay_negative_internal_and_postcheck",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "transfer_reserve_fix",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_delete_offer_failure_internal",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "547f63b98f36c7969f2194565217e8a70bda4dc07ead84aad1e84e2895a59873",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
